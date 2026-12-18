@@ -1,5 +1,7 @@
 # Engineering Bookshelf Studio
 
+[YouTube: @EngineeringBookshelf](https://www.youtube.com/@EngineeringBookshelf) · [Instagram: @engineeringbookshelf](https://www.instagram.com/engineeringbookshelf/)
+
 Code-generated explainer videos. Every frame of [The Engineering Bookshelf](https://www.youtube.com/@EngineeringBookshelf) is written in React with [Remotion](https://www.remotion.dev) and narrated with an [ElevenLabs](https://elevenlabs.io) voice. That covers the long chapter videos, YouTube Shorts and Instagram reels. No video editor is involved: change the code, re-render, and the video updates.
 
 What the channel covers:
