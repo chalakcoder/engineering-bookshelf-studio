@@ -1,0 +1,218 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch602/s01.mp3",
+   "frames": 977,
+   "cues": {
+    "save": 0,
+    "refresh": 232,
+    "old": 290,
+    "notlost": 374,
+    "ch": 590,
+    "promise": 792
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch602/s02.mp3",
+   "frames": 1161,
+   "cues": {
+    "readheavy": 0,
+    "scale": 272,
+    "async": 449,
+    "sync": 573,
+    "lag": 770
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch602/s03.mp3",
+   "frames": 1227,
+   "cues": {
+    "same": 0,
+    "stop": 204,
+    "ec": 448,
+    "how": 538,
+    "normal": 676,
+    "spike": 749,
+    "measure": 946
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch602/s04.mp3",
+   "frames": 1216,
+   "cues": {
+    "trace": 0,
+    "write": 95,
+    "ok": 260,
+    "read": 316,
+    "stale": 443,
+    "old": 519,
+    "need": 816,
+    "others": 1069
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch602/s05.mp3",
+   "frames": 1003,
+   "cues": {
+    "fix1": 0,
+    "profile": 223,
+    "menu": 347,
+    "rule": 475,
+    "catch": 665,
+    "lost": 871
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch602/s06.mp3",
+   "frames": 1024,
+   "cues": {
+    "fix2": 0,
+    "stamp": 98,
+    "window": 290,
+    "after": 430,
+    "monitor": 559,
+    "guess": 792
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch602/s07.mp3",
+   "frames": 1435,
+   "cues": {
+    "fix3": 0,
+    "pos": 177,
+    "ask": 338,
+    "route": 560,
+    "wait": 716,
+    "logical": 811,
+    "mongo": 1111
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch602/s08.mp3",
+   "frames": 1051,
+   "cues": {
+    "devices": 0,
+    "nometa": 177,
+    "central": 326,
+    "regions": 514,
+    "same": 842
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch602/s09.mp3",
+   "frames": 847,
+   "cues": {
+    "sofar": 0,
+    "s1": 87,
+    "s2": 244,
+    "s3": 383,
+    "s4": 559,
+    "weird": 650
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch602/s10.mp3",
+   "frames": 929,
+   "cues": {
+    "reviews": 0,
+    "ravi": 93,
+    "r1": 226,
+    "r2": 413,
+    "gone": 564,
+    "back": 614,
+    "mono": 778
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch602/s11.mp3",
+   "frames": 1171,
+   "cues": {
+    "promise": 0,
+    "ladder": 290,
+    "hash": 458,
+    "calc": 580,
+    "fail": 816,
+    "careful": 984
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch602/s12.mp3",
+   "frames": 1030,
+   "cues": {
+    "chat": 0,
+    "q": 93,
+    "a": 242,
+    "order": 332,
+    "observer": 430,
+    "cause": 629,
+    "prefix": 749
+   }
+  },
+  {
+   "n": 13,
+   "audio": "voiceover/hi/ch602/s13.mp3",
+   "frames": 1408,
+   "cues": {
+    "single": 0,
+    "shards": 231,
+    "qa": 527,
+    "ab": 652,
+    "read": 770,
+    "fix": 910,
+    "track": 1150
+   }
+  },
+  {
+   "n": 14,
+   "audio": "voiceover/hi/ch602/s14.mp3",
+   "frames": 1169,
+   "cues": {
+    "worst": 0,
+    "fine": 314,
+    "bad": 439,
+    "pretend": 607,
+    "appcode": 787,
+    "db": 950
+   }
+  },
+  {
+   "n": 15,
+   "audio": "voiceover/hi/ch602/s15.mp3",
+   "frames": 1214,
+   "cues": {
+    "tx": 0,
+    "gaveup": 225,
+    "nuance": 588,
+    "lin": 667,
+    "ladder": 943
+   }
+  },
+  {
+   "n": 16,
+   "audio": "voiceover/hi/ch602/s16.mp3",
+   "frames": 1378,
+   "cues": {
+    "r1": 0,
+    "r2": 307,
+    "r3": 513,
+    "r4": 698,
+    "r5": 914,
+    "next": 1072,
+    "thanks": 1301
+   }
+  }
+ ]
+}

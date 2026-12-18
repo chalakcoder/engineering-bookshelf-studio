@@ -1,0 +1,159 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch6/s01.mp3",
+   "frames": 818,
+   "cues": {
+    "post": 0,
+    "nobug": 147,
+    "copy": 203,
+    "ch": 399,
+    "hard": 609
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch6/s02.mp3",
+   "frames": 1173,
+   "cues": {
+    "why": 0,
+    "avail": 76,
+    "dur": 280,
+    "lat": 470,
+    "scale": 607,
+    "fam": 755,
+    "backup": 933
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch6/s03.mp3",
+   "frames": 845,
+   "cues": {
+    "leader": 0,
+    "writes": 95,
+    "log": 235,
+    "follow": 355,
+    "reads": 491,
+    "who": 655
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch6/s04.mp3",
+   "frames": 1071,
+   "cues": {
+    "ok": 0,
+    "sync": 146,
+    "stall": 391,
+    "async": 523,
+    "semi": 715
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch6/s05.mp3",
+   "frames": 945,
+   "cues": {
+    "new": 0,
+    "snap": 200,
+    "pos": 286,
+    "after": 379,
+    "live": 487,
+    "crash": 602
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch6/s06.mp3",
+   "frames": 1173,
+   "cues": {
+    "dies": 0,
+    "detect": 110,
+    "promote": 211,
+    "route": 307,
+    "lost": 387,
+    "github": 645,
+    "split": 945
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch6/s07.mp3",
+   "frames": 1046,
+   "cues": {
+    "ship": 0,
+    "stmt": 83,
+    "wal": 346,
+    "logical": 662,
+    "cdc": 803
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch6/s08.mp3",
+   "frames": 1212,
+   "cues": {
+    "lag": 0,
+    "eventual": 227,
+    "ryw": 423,
+    "mono": 657,
+    "prefix": 974
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch6/s09.mp3",
+   "frames": 981,
+   "cues": {
+    "multi": 0,
+    "local": 110,
+    "phone": 292,
+    "docs": 465,
+    "conf": 601,
+    "avoid": 815
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch6/s10.mp3",
+   "frames": 1049,
+   "cues": {
+    "title": 0,
+    "concur": 165,
+    "lww": 338,
+    "sib": 534,
+    "cart": 647,
+    "crdt": 837
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch6/s11.mp3",
+   "frames": 1044,
+   "cues": {
+    "none": 0,
+    "write": 184,
+    "read": 338,
+    "overlap": 490,
+    "repair": 691,
+    "not": 891
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch6/s12.mp3",
+   "frames": 969,
+   "cues": {
+    "r1": 0,
+    "r2": 170,
+    "r3": 307,
+    "r4": 479,
+    "next": 683,
+    "thanks": 887
+   }
+  }
+ ]
+}

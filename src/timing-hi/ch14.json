@@ -1,0 +1,165 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch14/s01.mp3",
+   "frames": 929,
+   "cues": {
+    "apply": 0,
+    "reject": 216,
+    "pin": 417,
+    "ch": 511,
+    "hero": 756
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch14/s02.mp3",
+   "frames": 854,
+   "cues": {
+    "check": 0,
+    "notenough": 225,
+    "reflect": 437,
+    "talk": 502,
+    "own": 597,
+    "revisit": 635,
+    "people": 710
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch14/s03.mp3",
+   "frames": 1111,
+   "cues": {
+    "weather": 0,
+    "loan": 173,
+    "cost": 385,
+    "no": 537,
+    "prison": 636,
+    "doors": 739
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch14/s04.mp3",
+   "frames": 1125,
+   "cues": {
+    "past": 0,
+    "bias": 156,
+    "drop": 403,
+    "proxy": 477,
+    "launder": 716,
+    "future": 900
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch14/s05.mp3",
+   "frames": 1003,
+   "cues": {
+    "cibil": 0,
+    "ml": 144,
+    "avg": 386,
+    "wrong": 569,
+    "hide": 689,
+    "appeal": 830
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch14/s06.mp3",
+   "frames": 1046,
+   "cues": {
+    "emi": 0,
+    "score": 199,
+    "job": 230,
+    "debt": 415,
+    "spiral": 475,
+    "echo": 757,
+    "system": 881
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch14/s07.mp3",
+   "frames": 1024,
+   "cues": {
+    "free": 0,
+    "ads": 153,
+    "customer": 203,
+    "track": 379,
+    "mic": 527,
+    "swap": 693,
+    "creepy": 860
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch14/s08.mp3",
+   "frames": 1044,
+   "cues": {
+    "agree": 0,
+    "cracks": 152,
+    "informed": 232,
+    "others": 351,
+    "forced": 521,
+    "gdpr": 674
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch14/s09.mp3",
+   "frames": 1075,
+   "cues": {
+    "secret": 0,
+    "patient": 95,
+    "doctors": 199,
+    "employer": 345,
+    "right": 451,
+    "moved": 611,
+    "settings": 799
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch14/s10.mp3",
+   "frames": 950,
+   "cues": {
+    "oil": 0,
+    "uranium": 79,
+    "who": 227,
+    "hack": 319,
+    "insider": 386,
+    "govt": 552,
+    "power": 696
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch14/s11.mp3",
+   "frames": 1164,
+   "cues": {
+    "smoke": 0,
+    "laws": 223,
+    "data": 477,
+    "tension": 573,
+    "purge": 833,
+    "leak": 1003
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch14/s12.mp3",
+   "frames": 1469,
+   "cues": {
+    "r1": 0,
+    "r2": 223,
+    "r3": 423,
+    "journey": 629,
+    "next": 1111,
+    "thanks": 1391
+   }
+  }
+ ]
+}

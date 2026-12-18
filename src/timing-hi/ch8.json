@@ -1,0 +1,160 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch8/s01.mp3",
+   "frames": 814,
+   "cues": {
+    "crash": 0,
+    "half": 181,
+    "race": 314,
+    "ch": 505,
+    "cost": 712
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch8/s02.mp3",
+   "frames": 1037,
+   "cues": {
+    "group": 0,
+    "begin": 160,
+    "commit": 309,
+    "abort": 472,
+    "nosql": 705,
+    "newsql": 847
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch8/s03.mp3",
+   "frames": 1089,
+   "cues": {
+    "acid": 0,
+    "a": 103,
+    "c": 346,
+    "i": 566,
+    "d": 736,
+    "layers": 861
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch8/s04.mp3",
+   "frames": 1101,
+   "cues": {
+    "two": 0,
+    "dirty": 215,
+    "atomic": 451,
+    "retry": 631,
+    "acklost": 765,
+    "email": 950
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch8/s05.mp3",
+   "frames": 962,
+   "cues": {
+    "weak": 0,
+    "rc": 237,
+    "nodirty": 323,
+    "nowrite": 559,
+    "car": 784
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch8/s06.mp3",
+   "frames": 1231,
+   "cues": {
+    "skew": 0,
+    "aal": 119,
+    "sees": 350,
+    "backup": 556,
+    "si": 645,
+    "txid": 895,
+    "noblock": 1058
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch8/s07.mp3",
+   "frames": 1024,
+   "cues": {
+    "lost": 0,
+    "both": 107,
+    "atomicw": 369,
+    "lock": 537,
+    "detect": 656,
+    "cas": 839
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch8/s08.mp3",
+   "frames": 1270,
+   "cues": {
+    "doctors": 0,
+    "check": 172,
+    "write": 388,
+    "skew": 526,
+    "pattern": 759,
+    "phantom": 981
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch8/s09.mp3",
+   "frames": 1073,
+   "cues": {
+    "serial": 0,
+    "ways": 265,
+    "one": 323,
+    "ram": 507,
+    "twopl": 722,
+    "dead": 899
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch8/s10.mp3",
+   "frames": 1082,
+   "cues": {
+    "ssi": 0,
+    "opt": 275,
+    "commit": 460,
+    "stale": 620,
+    "abort": 750,
+    "cont": 876
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch8/s11.mp3",
+   "frames": 1193,
+   "cues": {
+    "nodes": 0,
+    "twopc": 280,
+    "yes": 436,
+    "decide": 581,
+    "crash": 747,
+    "idem": 956
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch8/s12.mp3",
+   "frames": 962,
+   "cues": {
+    "r1": 0,
+    "r2": 171,
+    "r3": 363,
+    "r4": 465,
+    "next": 632,
+    "thanks": 885
+   }
+  }
+ ]
+}

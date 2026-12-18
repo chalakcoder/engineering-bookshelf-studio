@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch7/s01.mp3",
+   "frames": 931,
+   "cues": {
+    "ten": 0,
+    "celeb": 232,
+    "ch": 539,
+    "q": 770
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch7/s02.mp3",
+   "frames": 1056,
+   "cues": {
+    "rep": 0,
+    "shard": 160,
+    "one": 329,
+    "both": 430,
+    "lead": 602,
+    "names": 757
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch7/s03.mp3",
+   "frames": 1085,
+   "cues": {
+    "ask": 0,
+    "no": 115,
+    "yes": 251,
+    "cost": 436,
+    "cross": 657,
+    "tenant": 806
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch7/s04.mp3",
+   "frames": 890,
+   "cues": {
+    "goal": 0,
+    "fair": 95,
+    "skew": 237,
+    "hot": 359,
+    "key": 535
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch7/s05.mp3",
+   "frames": 1058,
+   "cues": {
+    "range": 0,
+    "scan": 304,
+    "trap": 460,
+    "fix": 712,
+    "split": 801
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch7/s06.mp3",
+   "frames": 1186,
+   "cues": {
+    "hash": 0,
+    "scatter": 103,
+    "lose": 556,
+    "mod": 722,
+    "add": 890,
+    "waste": 1053
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch7/s07.mp3",
+   "frames": 1157,
+   "cues": {
+    "fixed": 0,
+    "map": 284,
+    "steal": 439,
+    "ranges": 650,
+    "consistent": 928
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch7/s08.mp3",
+   "frames": 1003,
+   "cues": {
+    "celeb": 0,
+    "one": 136,
+    "salt": 374,
+    "read": 602,
+    "track": 736
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch7/s09.mp3",
+   "frames": 991,
+   "cues": {
+    "who": 0,
+    "auto": 122,
+    "slow": 352,
+    "dead": 479,
+    "move": 559,
+    "cascade": 662,
+    "human": 811
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch7/s10.mp3",
+   "frames": 986,
+   "cues": {
+    "where": 0,
+    "any": 138,
+    "tier": 287,
+    "smart": 434,
+    "zk": 571,
+    "notify": 823
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch7/s11.mp3",
+   "frames": 1017,
+   "cues": {
+    "q": 0,
+    "local": 172,
+    "lw": 314,
+    "global": 559,
+    "gr": 747
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch7/s12.mp3",
+   "frames": 1017,
+   "cues": {
+    "r1": 0,
+    "r2": 188,
+    "r3": 338,
+    "r4": 514,
+    "next": 687,
+    "thanks": 939
+   }
+  }
+ ]
+}

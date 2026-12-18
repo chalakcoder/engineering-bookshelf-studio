@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/ch2/s01.mp3",
+   "frames": 794,
+   "cues": {
+    "slow": 0,
+    "users": 113,
+    "ch": 329,
+    "w1": 544,
+    "w2": 573,
+    "w3": 602,
+    "w4": 638,
+    "measure": 675
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/ch2/s02.mp3",
+   "frames": 1094,
+   "cues": {
+    "ex": 0,
+    "stats": 126,
+    "pull": 339,
+    "pullMath": 608,
+    "push": 793,
+    "trivial": 1014
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/ch2/s03.mp3",
+   "frames": 915,
+   "cues": {
+    "fan": 0,
+    "mv": 185,
+    "cost": 316,
+    "celeb": 431,
+    "hundredM": 486,
+    "hybrid": 677
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/ch2/s04.mp3",
+   "frames": 991,
+   "cues": {
+    "two": 41,
+    "rt": 87,
+    "tp": 178,
+    "queue": 404,
+    "retry": 603,
+    "storm": 781
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/ch2/s05.mp3",
+   "frames": 840,
+   "cues": {
+    "avg": 91,
+    "sort": 142,
+    "p50": 242,
+    "p99": 384,
+    "tail": 511,
+    "valuable": 578
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/ch2/s06.mp3",
+   "frames": 969,
+   "cues": {
+    "fan": 0,
+    "onePct": 205,
+    "slo": 422,
+    "sla": 593,
+    "merge": 762
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/ch2/s07.mp3",
+   "frames": 1001,
+   "cues": {
+    "rel": 0,
+    "fault": 139,
+    "failure": 240,
+    "goal": 368,
+    "scale": 488,
+    "disks": 559,
+    "indep": 683,
+    "corr": 778
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/ch2/s08.mp3",
+   "frames": 886,
+   "cues": {
+    "red": 0,
+    "rolling": 207,
+    "people": 348,
+    "blame": 518,
+    "list": 571,
+    "post": 701
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/ch2/s09.mp3",
+   "frames": 938,
+   "cues": {
+    "wrong": 0,
+    "describe": 115,
+    "up": 326,
+    "disk": 415,
+    "out": 518,
+    "nomagic": 622,
+    "tenx": 677,
+    "dont": 811
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/ch2/s10.mp3",
+   "frames": 1027,
+   "cues": {
+    "maint": 0,
+    "cost": 63,
+    "three": 324,
+    "op": 380,
+    "simp": 463,
+    "sql": 595,
+    "evo": 687,
+    "rev": 780
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/ch2/s11.mp3",
+   "frames": 900,
+   "cues": {
+    "r1": 40,
+    "r2": 206,
+    "r3": 354,
+    "r4": 478,
+    "next": 624,
+    "thanks": 823
+   }
+  }
+ ]
+}

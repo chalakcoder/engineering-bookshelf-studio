@@ -1,0 +1,40 @@
+import React from 'react';
+import {S01Hook} from './S01Hook';
+import {S02Leader} from './S02Leader';
+import {S03Sync} from './S03Sync';
+import {S04Async} from './S04Async';
+import {S05Semi} from './S05Semi';
+import {S06NewFollower} from './S06NewFollower';
+import {S07FollowerCrash} from './S07FollowerCrash';
+import {S08SoFar} from './S08SoFar';
+import {S09Detect} from './S09Detect';
+import {S10Choose} from './S10Choose';
+import {S11LostWrites} from './S11LostWrites';
+import {S12GitHub} from './S12GitHub';
+import {S13SplitBrain} from './S13SplitBrain';
+import {S14Timeout} from './S14Timeout';
+import {S15Statement} from './S15Statement';
+import {S16Wal} from './S16Wal';
+import {S17Logical} from './S17Logical';
+import {S18Recap} from './S18Recap';
+
+export const SCENES_CH601: {id: string; component: React.FC}[] = [
+  {id: 'C601-S01-Hook', component: S01Hook},
+  {id: 'C601-S02-Leader', component: S02Leader},
+  {id: 'C601-S03-Sync', component: S03Sync},
+  {id: 'C601-S04-Async', component: S04Async},
+  {id: 'C601-S05-Semi', component: S05Semi},
+  {id: 'C601-S06-NewFollower', component: S06NewFollower},
+  {id: 'C601-S07-FollowerCrash', component: S07FollowerCrash},
+  {id: 'C601-S08-SoFar', component: S08SoFar},
+  {id: 'C601-S09-Detect', component: S09Detect},
+  {id: 'C601-S10-Choose', component: S10Choose},
+  {id: 'C601-S11-LostWrites', component: S11LostWrites},
+  {id: 'C601-S12-GitHub', component: S12GitHub},
+  {id: 'C601-S13-SplitBrain', component: S13SplitBrain},
+  {id: 'C601-S14-Timeout', component: S14Timeout},
+  {id: 'C601-S15-Statement', component: S15Statement},
+  {id: 'C601-S16-Wal', component: S16Wal},
+  {id: 'C601-S17-Logical', component: S17Logical},
+  {id: 'C601-S18-Recap', component: S18Recap},
+];

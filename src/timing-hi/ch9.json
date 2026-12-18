@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch9/s01.mp3",
+   "frames": 965,
+   "cues": {
+    "freeze": 0,
+    "elect": 199,
+    "wake": 344,
+    "ch": 524,
+    "truth": 797
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch9/s02.mp3",
+   "frames": 1032,
+   "cues": {
+    "one": 0,
+    "many": 220,
+    "partial": 381,
+    "unknown": 641,
+    "scale": 787
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch9/s03.mp3",
+   "frames": 1030,
+   "cues": {
+    "send": 0,
+    "lost": 136,
+    "dead": 266,
+    "reply": 398,
+    "same": 525,
+    "tcp": 700
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch9/s04.mp3",
+   "frames": 1152,
+   "cues": {
+    "timeout": 0,
+    "short": 148,
+    "long": 422,
+    "queues": 598,
+    "measure": 794,
+    "phi": 952
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch9/s05.mp3",
+   "frames": 948,
+   "cues": {
+    "two": 0,
+    "wall": 100,
+    "mono": 347,
+    "drift": 556,
+    "silent": 764
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch9/s06.mp3",
+   "frames": 1035,
+   "cues": {
+    "lww": 0,
+    "a": 52,
+    "b": 275,
+    "drop": 607,
+    "logical": 796
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch9/s07.mp3",
+   "frames": 868,
+   "cues": {
+    "range": 0,
+    "nooverlap": 199,
+    "overlap": 314,
+    "spanner": 429,
+    "wait": 532,
+    "gps": 676
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch9/s08.mp3",
+   "frames": 984,
+   "cues": {
+    "lease": 0,
+    "check": 182,
+    "causes": 350,
+    "expired": 559,
+    "unsafe": 699,
+    "unaware": 827
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch9/s09.mp3",
+   "frames": 835,
+   "cues": {
+    "alone": 0,
+    "deaf": 124,
+    "quorum": 287,
+    "votes": 439,
+    "onlyone": 640
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch9/s10.mp3",
+   "frames": 1130,
+   "cues": {
+    "zombie": 0,
+    "t33": 184,
+    "t34": 379,
+    "reject": 597,
+    "resource": 875
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch9/s11.mp3",
+   "frames": 1075,
+   "cues": {
+    "honest": 0,
+    "byz": 146,
+    "model": 357,
+    "safety": 633,
+    "liveness": 787,
+    "dst": 892
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch9/s12.mp3",
+   "frames": 1114,
+   "cues": {
+    "r1": 0,
+    "r2": 194,
+    "r3": 361,
+    "r4": 543,
+    "next": 680,
+    "thanks": 1036
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/s01.mp3",
+   "frames": 715,
+   "cues": {
+    "title": 0,
+    "noPerfect": 207,
+    "book": 396,
+    "walk": 622
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/s02.mp3",
+   "frames": 672,
+   "cues": {
+    "a": 102,
+    "b": 187,
+    "c": 317,
+    "d": 371
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/s03.mp3",
+   "frames": 1252,
+   "cues": {
+    "table": 0,
+    "ask1": 151,
+    "oneRow": 201,
+    "oltp": 367,
+    "ask2": 599,
+    "sweep": 750,
+    "cols": 860,
+    "perStore": 941,
+    "olap": 1016,
+    "same": 1109
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/s04.mp3",
+   "frames": 1053,
+   "cues": {
+    "q": 0,
+    "r1": 125,
+    "r2": 314,
+    "r3": 455,
+    "r4": 580,
+    "wh": 755,
+    "etl": 956
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/s05.mp3",
+   "frames": 1145,
+   "cues": {
+    "lake": 0,
+    "lakeDef": 224,
+    "etl": 443,
+    "elt": 608,
+    "reverse": 889
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/s06.mp3",
+   "frames": 1267,
+   "cues": {
+    "sor": 93,
+    "wins": 292,
+    "derived": 424,
+    "test": 728,
+    "cache": 854,
+    "lostSor": 943,
+    "usage": 1054
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/s07.mp3",
+   "frames": 1094,
+   "cues": {
+    "intro": 0,
+    "peak": 158,
+    "steady": 323,
+    "spiky": 592,
+    "control": 867
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/s08.mp3",
+   "frames": 1020,
+   "cues": {
+    "intro": 0,
+    "coupled": 128,
+    "dies": 273,
+    "split": 370,
+    "s3": 462,
+    "kill": 713,
+    "net": 856
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/s09.mp3",
+   "frames": 1593,
+   "cues": {
+    "why": 0,
+    "reasons": 72,
+    "cost": 557,
+    "send": 679,
+    "f1": 763,
+    "f2": 826,
+    "f3": 921,
+    "same": 1036,
+    "retry": 1175,
+    "advice": 1297
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/s10.mp3",
+   "frames": 1152,
+   "cues": {
+    "people": 0,
+    "gdpr": 71,
+    "log": 236,
+    "spread": 347,
+    "hard": 523,
+    "iceberg": 638,
+    "below": 760,
+    "less": 1010
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/s11.mp3",
+   "frames": 802,
+   "cues": {
+    "r1": 46,
+    "r2": 154,
+    "r3": 292,
+    "r4": 426,
+    "next": 518,
+    "thanks": 730
+   }
+  }
+ ]
+}

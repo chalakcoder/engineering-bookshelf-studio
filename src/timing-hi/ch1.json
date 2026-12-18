@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch1/s01.mp3",
+   "frames": 789,
+   "cues": {
+    "title": 0,
+    "noPerfect": 219,
+    "book": 476,
+    "walk": 693
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch1/s02.mp3",
+   "frames": 737,
+   "cues": {
+    "a": 117,
+    "b": 208,
+    "c": 333,
+    "d": 416
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch1/s03.mp3",
+   "frames": 1351,
+   "cues": {
+    "table": 0,
+    "ask1": 187,
+    "oneRow": 271,
+    "oltp": 448,
+    "ask2": 675,
+    "sweep": 837,
+    "cols": 931,
+    "perStore": 1000,
+    "olap": 1099,
+    "same": 1214
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch1/s04.mp3",
+   "frames": 1209,
+   "cues": {
+    "q": 0,
+    "r1": 159,
+    "r2": 349,
+    "r3": 511,
+    "r4": 652,
+    "wh": 867,
+    "etl": 1075
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch1/s05.mp3",
+   "frames": 1270,
+   "cues": {
+    "lake": 0,
+    "lakeDef": 297,
+    "etl": 525,
+    "elt": 715,
+    "reverse": 1022
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch1/s06.mp3",
+   "frames": 1586,
+   "cues": {
+    "sor": 112,
+    "wins": 388,
+    "derived": 551,
+    "test": 911,
+    "cache": 1084,
+    "lostSor": 1178,
+    "usage": 1288
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch1/s07.mp3",
+   "frames": 1375,
+   "cues": {
+    "intro": 0,
+    "peak": 215,
+    "steady": 429,
+    "spiky": 727,
+    "control": 1060
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch1/s08.mp3",
+   "frames": 1132,
+   "cues": {
+    "intro": 0,
+    "coupled": 116,
+    "dies": 263,
+    "split": 393,
+    "s3": 514,
+    "kill": 809,
+    "net": 965
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch1/s09.mp3",
+   "frames": 1812,
+   "cues": {
+    "why": 0,
+    "reasons": 80,
+    "cost": 575,
+    "send": 739,
+    "f1": 860,
+    "f2": 938,
+    "f3": 1031,
+    "same": 1161,
+    "retry": 1303,
+    "advice": 1466
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch1/s10.mp3",
+   "frames": 1375,
+   "cues": {
+    "people": 0,
+    "gdpr": 107,
+    "log": 303,
+    "spread": 436,
+    "hard": 652,
+    "iceberg": 788,
+    "below": 897,
+    "less": 1187
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch1/s11.mp3",
+   "frames": 969,
+   "cues": {
+    "r1": 73,
+    "r2": 187,
+    "r3": 345,
+    "r4": 491,
+    "next": 639,
+    "thanks": 892
+   }
+  }
+ ]
+}

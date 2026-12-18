@@ -1,0 +1,162 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch13/s01.mp3",
+   "frames": 828,
+   "cues": {
+    "sale": 0,
+    "split": 218,
+    "forever": 372,
+    "ch": 458,
+    "log": 621
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch13/s02.mp3",
+   "frames": 866,
+   "cues": {
+    "one": 0,
+    "tools": 93,
+    "copies": 345,
+    "hard": 485,
+    "record": 641
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch13/s03.mp3",
+   "frames": 1020,
+   "cues": {
+    "dual": 0,
+    "race": 173,
+    "disagree": 386,
+    "cdc": 525,
+    "same": 789,
+    "xa": 856
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch13/s04.mp3",
+   "frames": 998,
+   "cues": {
+    "limits": 0,
+    "limit": 81,
+    "unfriend": 391,
+    "late": 599,
+    "oops": 691,
+    "open": 804
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch13/s05.mp3",
+   "frames": 919,
+   "cues": {
+    "change": 0,
+    "rail": 127,
+    "view": 374,
+    "shift": 561,
+    "undo": 650,
+    "kappa": 732
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch13/s06.mp3",
+   "frames": 1006,
+   "cues": {
+    "index": 0,
+    "snap": 146,
+    "keep": 309,
+    "same": 408,
+    "unbundle": 468,
+    "loose": 674,
+    "but": 821
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch13/s07.mp3",
+   "frames": 950,
+   "cues": {
+    "sheet": 0,
+    "goal": 187,
+    "fx": 338,
+    "ask": 451,
+    "down": 552,
+    "sub": 636,
+    "fast": 803
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch13/s08.mp3",
+   "frames": 933,
+   "cues": {
+    "paths": 0,
+    "write": 110,
+    "read": 226,
+    "move": 302,
+    "screen": 449,
+    "score": 562,
+    "offline": 734
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch13/s09.mp3",
+   "frames": 1010,
+   "cues": {
+    "pay": 0,
+    "who": 192,
+    "tcp": 256,
+    "txn": 407,
+    "id": 578,
+    "e2e": 813
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch13/s10.mp3",
+   "frames": 873,
+   "cues": {
+    "tatkal": 0,
+    "nolock": 149,
+    "shard": 213,
+    "single": 341,
+    "first": 501,
+    "second": 596,
+    "multi": 669
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch13/s11.mp3",
+   "frames": 926,
+   "cues": {
+    "two": 0,
+    "time": 87,
+    "integ": 293,
+    "sorry": 458,
+    "audit": 713
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch13/s12.mp3",
+   "frames": 895,
+   "cues": {
+    "r1": 0,
+    "r2": 187,
+    "r3": 344,
+    "r4": 455,
+    "next": 605,
+    "thanks": 818
+   }
+  }
+ ]
+}

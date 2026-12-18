@@ -1,0 +1,162 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch10/s01.mp3",
+   "frames": 763,
+   "cues": {
+    "score": 0,
+    "bryce": 160,
+    "stale": 343,
+    "ch": 466,
+    "one": 593,
+    "cost": 685
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch10/s02.mp3",
+   "frames": 1053,
+   "cues": {
+    "reps": 0,
+    "ev": 193,
+    "lin": 350,
+    "write": 619,
+    "read": 677,
+    "after": 759,
+    "recency": 939
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch10/s03.mp3",
+   "frames": 1022,
+   "cues": {
+    "confuse": 0,
+    "ser": 200,
+    "linz": 507,
+    "seronly": 685,
+    "both": 797
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch10/s04.mp3",
+   "frames": 979,
+   "cues": {
+    "need": 0,
+    "lock": 86,
+    "unique": 302,
+    "video": 514,
+    "upload": 603,
+    "old": 759
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch10/s05.mp3",
+   "frames": 945,
+   "cues": {
+    "single": 0,
+    "cons": 211,
+    "multi": 304,
+    "quorum": 350,
+    "race": 547,
+    "b": 735
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch10/s06.mp3",
+   "frames": 948,
+   "cues": {
+    "cut": 0,
+    "cp": 106,
+    "ap": 298,
+    "cap": 439,
+    "speed": 633
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch10/s07.mp3",
+   "frames": 965,
+   "cues": {
+    "ids": 0,
+    "lamport": 203,
+    "tick": 328,
+    "jump": 398,
+    "causal": 530,
+    "hlc": 676,
+    "vector": 806
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch10/s08.mp3",
+   "frames": 1051,
+   "cues": {
+    "photo": 0,
+    "priv": 103,
+    "up": 253,
+    "snap": 484,
+    "oracle": 693,
+    "wait": 875
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch10/s09.mp3",
+   "frames": 1032,
+   "cues": {
+    "agree": 0,
+    "props": 203,
+    "agreement": 275,
+    "integrity": 367,
+    "validity": 455,
+    "term": 542,
+    "faces": 683
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch10/s10.mp3",
+   "frames": 1092,
+   "cues": {
+    "epoch": 0,
+    "elect": 244,
+    "append": 505,
+    "overlap": 623,
+    "vs2pc": 893
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch10/s11.mp3",
+   "frames": 988,
+   "cues": {
+    "rent": 0,
+    "small": 218,
+    "lease": 393,
+    "fence": 468,
+    "watch": 563,
+    "fit": 647,
+    "cost": 764
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch10/s12.mp3",
+   "frames": 1130,
+   "cues": {
+    "r1": 0,
+    "r2": 225,
+    "r3": 376,
+    "r4": 529,
+    "next": 811,
+    "thanks": 1053
+   }
+  }
+ ]
+}

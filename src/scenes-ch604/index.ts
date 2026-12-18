@@ -1,0 +1,40 @@
+import React from 'react';
+import {S01Hook} from './S01Hook';
+import {S02NoLeader} from './S02NoLeader';
+import {S03NodeDown} from './S03NodeDown';
+import {S04Repair} from './S04Repair';
+import {S05Merkle} from './S05Merkle';
+import {S06Quorum} from './S06Quorum';
+import {S07Choose} from './S07Choose';
+import {S08SoFar} from './S08SoFar';
+import {S09Sloppy} from './S09Sloppy';
+import {S10ReadDuringWrite} from './S10ReadDuringWrite';
+import {S11StaleRestore} from './S11StaleRestore';
+import {S12Concurrent} from './S12Concurrent';
+import {S13Regions} from './S13Regions';
+import {S14HappensBefore} from './S14HappensBefore';
+import {S15Versions} from './S15Versions';
+import {S16Tombstones} from './S16Tombstones';
+import {S17VersionVectors} from './S17VersionVectors';
+import {S18Recap} from './S18Recap';
+
+export const SCENES_CH604: {id: string; component: React.FC}[] = [
+  {id: 'C604-S01-Hook', component: S01Hook},
+  {id: 'C604-S02-NoLeader', component: S02NoLeader},
+  {id: 'C604-S03-NodeDown', component: S03NodeDown},
+  {id: 'C604-S04-Repair', component: S04Repair},
+  {id: 'C604-S05-Merkle', component: S05Merkle},
+  {id: 'C604-S06-Quorum', component: S06Quorum},
+  {id: 'C604-S07-Choose', component: S07Choose},
+  {id: 'C604-S08-SoFar', component: S08SoFar},
+  {id: 'C604-S09-Sloppy', component: S09Sloppy},
+  {id: 'C604-S10-ReadDuringWrite', component: S10ReadDuringWrite},
+  {id: 'C604-S11-StaleRestore', component: S11StaleRestore},
+  {id: 'C604-S12-Concurrent', component: S12Concurrent},
+  {id: 'C604-S13-Regions', component: S13Regions},
+  {id: 'C604-S14-HappensBefore', component: S14HappensBefore},
+  {id: 'C604-S15-Versions', component: S15Versions},
+  {id: 'C604-S16-Tombstones', component: S16Tombstones},
+  {id: 'C604-S17-VersionVectors', component: S17VersionVectors},
+  {id: 'C604-S18-Recap', component: S18Recap},
+];

@@ -1,0 +1,12 @@
+node_modules
+dist
+out
+.DS_Store
+.env
+public/voiceover/*
+!public/voiceover/.gitkeep
+.sheets
+.voiceover-*
+voice-samples
+voiceover-align
+__pycache__

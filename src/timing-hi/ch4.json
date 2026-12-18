@@ -1,0 +1,161 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch4/s01.mp3",
+   "frames": 940,
+   "cues": {
+    "two": 0,
+    "hood": 239,
+    "tune": 395,
+    "fam1": 664,
+    "fam2": 803
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch4/s02.mp3",
+   "frames": 1065,
+   "cues": {
+    "file": 0,
+    "write": 134,
+    "read": 333,
+    "slower": 501,
+    "index": 601,
+    "cost": 788
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch4/s03.mp3",
+   "frames": 1044,
+   "cues": {
+    "hash": 0,
+    "jump": 242,
+    "but": 321,
+    "sorted": 496,
+    "sparse": 683,
+    "find": 851
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch4/s04.mp3",
+   "frames": 1277,
+   "cues": {
+    "q": 0,
+    "mem": 172,
+    "flush": 351,
+    "read": 571,
+    "compact": 753,
+    "tomb": 985,
+    "lsm": 1073
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch4/s05.mp3",
+   "frames": 1200,
+   "cues": {
+    "waste": 0,
+    "bloom": 133,
+    "styles": 489,
+    "size": 565,
+    "level": 815,
+    "who": 1019
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch4/s06.mp3",
+   "frames": 1216,
+   "cues": {
+    "btree": 0,
+    "pages": 189,
+    "find": 444,
+    "depth": 679,
+    "split": 891,
+    "wal": 997
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch4/s07.mp3",
+   "frames": 1161,
+   "cues": {
+    "which": 0,
+    "rule": 47,
+    "seq": 285,
+    "pages": 489,
+    "amp": 641,
+    "stall": 764,
+    "test": 932
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch4/s08.mp3",
+   "frames": 1157,
+   "cues": {
+    "more": 0,
+    "sec": 121,
+    "where": 343,
+    "cover": 608,
+    "mem": 813
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch4/s09.mp3",
+   "frames": 1116,
+   "cues": {
+    "game": 0,
+    "q": 76,
+    "row": 247,
+    "col": 371,
+    "who": 590,
+    "lake": 777
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch4/s10.mp3",
+   "frames": 1270,
+   "cues": {
+    "comp": 0,
+    "bitmap": 94,
+    "and": 394,
+    "sort": 616,
+    "batch": 776,
+    "cube": 926
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch4/s11.mp3",
+   "frames": 1207,
+   "cues": {
+    "special": 0,
+    "geo": 95,
+    "text": 359,
+    "vec": 592,
+    "hnsw": 887,
+    "rag": 1051
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch4/s12.mp3",
+   "frames": 1044,
+   "cues": {
+    "r1": 23,
+    "r2": 230,
+    "r3": 417,
+    "r4": 592,
+    "next": 727,
+    "thanks": 967
+   }
+  }
+ ]
+}

@@ -1,0 +1,155 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch12/s01.mp3",
+   "frames": 789,
+   "cues": {
+    "dip": 0,
+    "spike": 201,
+    "calm": 273,
+    "deploy": 384,
+    "ch": 576,
+    "journey": 669
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch12/s02.mp3",
+   "frames": 785,
+   "cues": {
+    "bounded": 0,
+    "unbounded": 115,
+    "event": 264,
+    "topic": 506,
+    "push": 586
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch12/s03.mp3",
+   "frames": 804,
+   "cues": {
+    "fast": 0,
+    "drop": 196,
+    "buffer": 285,
+    "back": 401,
+    "broker": 545
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch12/s04.mp3",
+   "frames": 782,
+   "cues": {
+    "lb": 0,
+    "fan": 239,
+    "ack": 343,
+    "redeliver": 425,
+    "order": 569,
+    "dlq": 628
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch12/s05.mp3",
+   "frames": 876,
+   "cues": {
+    "log": 0,
+    "parts": 117,
+    "offset": 293,
+    "bookmark": 427,
+    "replay": 617,
+    "lag": 718
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch12/s06.mp3",
+   "frames": 955,
+   "cues": {
+    "dual": 0,
+    "race": 211,
+    "diverge": 443,
+    "cdc": 621,
+    "followers": 813
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch12/s07.mp3",
+   "frames": 886,
+   "cues": {
+    "ledger": 0,
+    "integral": 156,
+    "two": 308,
+    "source": 437,
+    "compact": 604,
+    "gdpr": 715
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch12/s08.mp3",
+   "frames": 915,
+   "cues": {
+    "etime": 0,
+    "ptime": 175,
+    "fake": 324,
+    "late": 537,
+    "options": 717
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch12/s09.mp3",
+   "frames": 818,
+   "cues": {
+    "tumble": 0,
+    "hop": 168,
+    "slide": 317,
+    "session": 468,
+    "state": 631
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch12/s10.mp3",
+   "frames": 1044,
+   "cues": {
+    "ss": 0,
+    "st": 213,
+    "tt": 477,
+    "common": 633,
+    "tax": 763
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch12/s11.mp3",
+   "frames": 933,
+   "cues": {
+    "crash": 0,
+    "retry": 139,
+    "micro": 398,
+    "checkpoint": 487,
+    "atomic": 583,
+    "idem": 710
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch12/s12.mp3",
+   "frames": 840,
+   "cues": {
+    "r1": 0,
+    "r2": 184,
+    "r3": 259,
+    "r4": 328,
+    "next": 494,
+    "thanks": 758
+   }
+  }
+ ]
+}

@@ -1,0 +1,160 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/hi/ch11/s01.mp3",
+   "frames": 879,
+   "cues": {
+    "bug": 0,
+    "db": 211,
+    "rerun": 363,
+    "ch": 578,
+    "scale": 685
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/hi/ch11/s02.mp3",
+   "frames": 1109,
+   "cues": {
+    "online": 0,
+    "batch": 321,
+    "through": 544,
+    "sched": 710,
+    "stream": 880
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/hi/ch11/s03.mp3",
+   "frames": 1071,
+   "cues": {
+    "immut": 0,
+    "derived": 223,
+    "human": 389,
+    "reuse": 669,
+    "cost": 786
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/hi/ch11/s04.mp3",
+   "frames": 859,
+   "cues": {
+    "log": 0,
+    "cat": 301,
+    "awk": 345,
+    "sort": 439,
+    "uniq": 539,
+    "top": 594,
+    "fast": 710
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/hi/ch11/s05.mp3",
+   "frames": 1125,
+   "cues": {
+    "two": 0,
+    "hash": 76,
+    "fits": 285,
+    "spill": 436,
+    "merge": 643,
+    "big": 809,
+    "limit": 942
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/hi/ch11/s06.mp3",
+   "frames": 1212,
+   "cues": {
+    "dos": 0,
+    "dfs": 129,
+    "blocks": 407,
+    "rep": 612,
+    "ec": 743,
+    "rename": 953
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/hi/ch11/s07.mp3",
+   "frames": 1107,
+   "cues": {
+    "orch": 0,
+    "dilemma": 250,
+    "dag": 513,
+    "fault": 723,
+    "retry": 790
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/hi/ch11/s08.mp3",
+   "frames": 1085,
+   "cues": {
+    "mr": 0,
+    "read": 239,
+    "map": 302,
+    "sortk": 422,
+    "reduce": 496,
+    "slow": 640,
+    "spark": 837
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/hi/ch11/s09.mp3",
+   "frames": 1078,
+   "cues": {
+    "shuffle": 0,
+    "mappers": 79,
+    "fetch": 439,
+    "mergek": 556,
+    "meet": 628,
+    "notrand": 775
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/hi/ch11/s10.mp3",
+   "frames": 994,
+   "cues": {
+    "join": 0,
+    "key": 203,
+    "same": 292,
+    "first": 488,
+    "nonet": 604,
+    "age": 779
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/hi/ch11/s11.mp3",
+   "frames": 1236,
+   "cues": {
+    "serve": 0,
+    "bad": 182,
+    "stream": 549,
+    "bulk": 731,
+    "swap": 851,
+    "sql": 988
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/hi/ch11/s12.mp3",
+   "frames": 965,
+   "cues": {
+    "r1": 0,
+    "r2": 253,
+    "r3": 416,
+    "r4": 587,
+    "next": 743,
+    "thanks": 887
+   }
+  }
+ ]
+}

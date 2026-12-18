@@ -1,0 +1,161 @@
+{
+ "fps": 30,
+ "scenes": [
+  {
+   "n": 1,
+   "audio": "voiceover/ch4/s01.mp3",
+   "frames": 730,
+   "cues": {
+    "two": 0,
+    "hood": 177,
+    "tune": 305,
+    "fam1": 527,
+    "fam2": 619
+   }
+  },
+  {
+   "n": 2,
+   "audio": "voiceover/ch4/s02.mp3",
+   "frames": 953,
+   "cues": {
+    "file": 0,
+    "write": 117,
+    "read": 274,
+    "slower": 427,
+    "index": 510,
+    "cost": 686
+   }
+  },
+  {
+   "n": 3,
+   "audio": "voiceover/ch4/s03.mp3",
+   "frames": 886,
+   "cues": {
+    "hash": 0,
+    "jump": 208,
+    "but": 260,
+    "sorted": 406,
+    "sparse": 561,
+    "find": 714
+   }
+  },
+  {
+   "n": 4,
+   "audio": "voiceover/ch4/s04.mp3",
+   "frames": 1065,
+   "cues": {
+    "q": 0,
+    "mem": 146,
+    "flush": 293,
+    "read": 455,
+    "compact": 614,
+    "tomb": 828,
+    "lsm": 907
+   }
+  },
+  {
+   "n": 5,
+   "audio": "voiceover/ch4/s05.mp3",
+   "frames": 994,
+   "cues": {
+    "waste": 0,
+    "bloom": 119,
+    "styles": 411,
+    "size": 485,
+    "level": 672,
+    "who": 854
+   }
+  },
+  {
+   "n": 6,
+   "audio": "voiceover/ch4/s06.mp3",
+   "frames": 1053,
+   "cues": {
+    "btree": 0,
+    "pages": 169,
+    "find": 359,
+    "depth": 545,
+    "split": 765,
+    "wal": 854
+   }
+  },
+  {
+   "n": 7,
+   "audio": "voiceover/ch4/s07.mp3",
+   "frames": 958,
+   "cues": {
+    "which": 0,
+    "rule": 48,
+    "seq": 230,
+    "pages": 399,
+    "amp": 529,
+    "stall": 650,
+    "test": 780
+   }
+  },
+  {
+   "n": 8,
+   "audio": "voiceover/ch4/s08.mp3",
+   "frames": 1053,
+   "cues": {
+    "more": 0,
+    "sec": 98,
+    "where": 288,
+    "cover": 543,
+    "mem": 766
+   }
+  },
+  {
+   "n": 9,
+   "audio": "voiceover/ch4/s09.mp3",
+   "frames": 1001,
+   "cues": {
+    "game": 0,
+    "q": 71,
+    "row": 240,
+    "col": 352,
+    "who": 551,
+    "lake": 697
+   }
+  },
+  {
+   "n": 10,
+   "audio": "voiceover/ch4/s10.mp3",
+   "frames": 988,
+   "cues": {
+    "comp": 0,
+    "bitmap": 52,
+    "and": 301,
+    "sort": 499,
+    "batch": 625,
+    "cube": 750
+   }
+  },
+  {
+   "n": 11,
+   "audio": "voiceover/ch4/s11.mp3",
+   "frames": 1030,
+   "cues": {
+    "special": 0,
+    "geo": 78,
+    "text": 304,
+    "vec": 509,
+    "hnsw": 761,
+    "rag": 877
+   }
+  },
+  {
+   "n": 12,
+   "audio": "voiceover/ch4/s12.mp3",
+   "frames": 926,
+   "cues": {
+    "r1": 0,
+    "r2": 167,
+    "r3": 324,
+    "r4": 480,
+    "next": 595,
+    "thanks": 853
+   }
+  }
+ ]
+}
